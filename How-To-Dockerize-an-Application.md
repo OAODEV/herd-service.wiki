@@ -16,7 +16,7 @@ There are several ways to handle configurable values:
 
 * Implemented as environment variables
 
-    * [You can use docker run commands or other methods to set these at runtime](#heading=h.g5ysdfk0xxh3)
+    * [You can use docker run commands or other methods to set these at runtime](https://github.com/OAODEV/herd-service/wiki/How-To-Dockerize-an-Application#run-your-container)
 
 * Mounting a file in the container at a specified location where the file name matches your key and whose content equals the value
 
@@ -88,7 +88,7 @@ Several options may be set on the command as well. For a full explanation, [plea
 
 The successful execution of docker build will output the name of the image as:
 
-Successfully built [image name]
+`Successfully built [image name]`
 
 # Run your container
 
