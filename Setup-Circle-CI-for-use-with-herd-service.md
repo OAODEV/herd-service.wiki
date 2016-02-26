@@ -25,17 +25,16 @@ On the Project Settings page for your repo, click Tweaks > Environmental Variabl
   </tr>
   <tr>
     <td>gcloud_email</td>
-    <td>
-“gcloud credentials “secure note in adops.1password.com Technology Vault.</td>
+    <td>"gcloud credentials" secure note in adops.1password.com Technology Vault.</td>
   </tr>
   <tr>
     <td>gcloud_key</td>
-    <td></td>
+    <td>"gcloud credentials" secure note in adops.1password.com Technology Vault.</td>
   </tr>
 </table>
 
 
-If you need to create new values for the above (thereby invalidating any existing ones - s):
+If you need to create new values for the above (thereby invalidating any existing ones):
 
 * First generate a new JSON key in the [Developer Console](https://console.developers.google.com/):
 
@@ -53,4 +52,4 @@ If you need to create new values for the above (thereby invalidating any existin
 
 * Set `gcloud_key` the resulting block of base64 encoded text.
 
-* Set `gcloud_email` to [`account-2@$gcloud_project_id.iam.gserviceaccount.com](mailto:`account-2@lexical-cider-93918.iam.gserviceaccount.com)`
+* Set `gcloud_email` to TBD
