@@ -150,7 +150,7 @@ Go to [https://circleci.com/add-projects](https://circleci.com/add-projects) and
 
 Since your circle.yml file lives in the git repo, you will want to enter all sensitive/secret values as environmental variables in the CCI UI so they are not exposed on GitHub,etc. 
 
-On the Project Settings page for your repo, click Tweaks > Environmental Variables in the left hand sidebar. Enter the names and values for the following.
+On the Project Settings page for your repo, click Tweaks > Environmental Variables in the left hand sidebar. To obtain an existing set of values for OAO Technology, use the following:
 
 <table>
   <tr>
