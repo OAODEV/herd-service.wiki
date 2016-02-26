@@ -186,8 +186,8 @@ If you need to create new values for the above (thereby invalidating any existin
 
 * Base64 encode the JSON file
 
-    * cat <keyfile.json> | base64
+    * cat keyfile.json | base64
 
 * Set `gcloud_key` the resulting block of base64 encoded text.
 
-* Set `gcloud_email` to TBD
+* Set `gcloud_email` to the email address listed under "Service Account" on the page for same the OAuth 2.0 client ID you selected/created in API Manager > Credentials page.
