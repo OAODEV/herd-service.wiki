@@ -14,7 +14,7 @@ Identify the service you are using:
 
 ### environment
 
-Add non-secret environment vars for herd & Google Cloud. Secret environment variables (credentials) are entered in the CCI UI (see TBD).
+Add non-secret environment vars for herd & Google Cloud. Secret environment variables (credentials) are entered in the CCI UI (see [below](https://github.com/OAODEV/herd-service/wiki/Setup-Circle-CI-for-use-with-herd-service#environmental-variables)).
 
     herd_service_name: foo-service
 
